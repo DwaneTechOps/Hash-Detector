@@ -1,5 +1,49 @@
+# Python cache and compiled files
 __pycache__/
 *.py[cod]
-*.save
+
+# Virtual environments
 venv/
+.venv/
+env/
+
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
+secrets/
+*.key
+*.pem
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Temporary and backup files
+*.save
+*.tmp
+*.bak
+*.log
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Private security data
+private/
+results/
+captures/
+*.pcap
+*.pcapng
+
+# Wordlists
+wordlists/*
+!wordlists/test.txt
+!wordlists/custom.txt
+!wordlists/README.md
