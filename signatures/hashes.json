@@ -1,0 +1,58 @@
+[
+    {
+        "name": "MD5",
+        "category": "General",
+        "pattern": "^[a-fA-F0-9]{32}$",
+        "hashcat": 0,
+        "john": "raw-md5",
+        "confidence": "Ambiguous"
+    },
+    {
+        "name": "MD4",
+        "category": "General",
+        "pattern": "^[a-fA-F0-9]{32}$",
+        "hashcat": 900,
+        "john": "raw-md4",
+        "confidence": "Ambiguous"
+    },
+    {
+        "name": "NTLM",
+        "category": "Windows",
+        "pattern": "^[a-fA-F0-9]{32}$",
+        "hashcat": 1000,
+        "john": "nt",
+        "confidence": "Ambiguous"
+    },
+    {
+        "name": "SHA-1",
+        "category": "General",
+        "pattern": "^[a-fA-F0-9]{40}$",
+        "hashcat": 100,
+        "john": "raw-sha1",
+        "confidence": "Ambiguous"
+    },
+    {
+        "name": "SHA-256",
+        "category": "General",
+        "pattern": "^[a-fA-F0-9]{64}$",
+        "hashcat": 1400,
+        "john": "raw-sha256",
+        "confidence": "Ambiguous"
+    },
+    {
+        "name": "SHA-512",
+        "category": "General",
+        "pattern": "^[a-fA-F0-9]{128}$",
+        "hashcat": 1700,
+        "john": "raw-sha512",
+        "confidence": "Ambiguous"
+    },
+    {
+        "name": "bcrypt",
+        "category": "Password Hashing",
+        "pattern": "^\\$2[abxy]\\$[0-9]{2}\\$[./A-Za-z0-9]{53}$",
+        "hashcat": 3200,
+        "john": "bcrypt",
+        "confidence": "High"
+    }
+]
