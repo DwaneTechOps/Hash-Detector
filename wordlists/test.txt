@@ -1,0 +1,7 @@
+hello
+apple
+banana
+example
+hashdetect
+testing
+password
