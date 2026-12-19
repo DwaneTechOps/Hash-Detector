@@ -87,13 +87,23 @@ Only use this tool against hashes and systems that you own or have explicit perm
 
 ## Development Roadmap
 
-- Interactive dictionary selection menu
-- Automatic dictionary discovery
-- Improved error handling
-- Expanded hash signature database
-- Additional verification capabilities
-- Automated testing
-- Improved command-line interface
+### Completed
+
+- [x] Signature-based hash identification
+- [x] Default and custom dictionary support
+- [x] Hashcat and John the Ripper format mapping
+- [x] Automated testing
+- [x] GitHub Actions continuous integration
+- [x] First public release (v0.1.0)
+
+### Planned
+
+- [ ] Interactive dictionary selection menu
+- [ ] Automatic dictionary discovery
+- [ ] Improved error handling
+- [ ] Expanded hash signature database
+- [ ] Additional verification capabilities
+- [ ] Improved command-line interface
 
 ## Author
 
