@@ -1,5 +1,5 @@
 # HashDetect
-
+[![HashDetect Automated Tests](https://github.com/DwaneTechOps/Hash-Detector/actions/workflows/tests.yml/badge.svg?branch=master)](https://github.com/DwaneTechOps/Hash-Detector/actions/workflows/tests.yml)
 A Python-based hash identification and dictionary verification tool developed by DwaneTechOps.
 
 ## Overview
